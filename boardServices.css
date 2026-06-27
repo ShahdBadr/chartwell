@@ -1,0 +1,329 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --navbar-bg: #ffffff;
+    --section-bg: #eeeeee;
+    --card-bg: #ffffff;
+
+    --title-color: #002d5b;
+    --paragraph-color: #555;
+    --secondary-text: #666;
+    --footer-bg: #002b5c;
+    --border-color: #dddddd;
+}
+[data-theme="dark"] {
+    --bg-color: #121212;
+    --border-color: #333333;
+    --text-color: #e0e0e0;
+    --navbar-bg: #1a1a1a;
+    --section-bg: #1e1e1e;
+    --card-bg: #252525;
+
+    --title-color: #ffffff;
+    --paragraph-color: #cccccc;
+    --secondary-text: #aaaaaa;
+    --footer-bg: #0d1117;
+}
+[data-theme="dark"] .card{
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+[data-theme="dark"] .stats-sidebar{
+    background: #1f1f1f;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.logo a {
+    background-color: transparent;
+    color: var(--base-link-color);
+    text-decoration: none;
+}
+.logo img{
+    border: 0;
+    max-width: 100%;
+    height: auto;
+    vertical-align: top;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    padding-left: 300px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+.dropdown a{
+    padding-bottom: 25px;
+    margin-bottom: -25px;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 150px;
+    top: 100%;
+    left: 0;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+    z-index: 9999;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    padding: 10px 0;
+    border-top: 3px solid #004a99;
+}
+.dropdown-content::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 100%;
+    height: 20px;
+    background: transparent;
+}
+.dropdown-content li:not(:last-child)::after {
+    content: "";
+    display: block;
+    width: 60%;
+    margin: 0 auto;
+    border-bottom: 0.5px solid rgba(0, 0, 0, 0.1); 
+    padding-top: 5px;
+}
+
+.dropdown-content li a {
+    display: block;
+    color: #999696;
+    box-sizing: border-box;
+    padding: 5px 20px;
+    text-decoration: none;
+    display: block;
+    font-size: 10px;
+    text-transform: none;
+    letter-spacing: 0;
+}
+.dropdown-content li a:hover {
+    color: #000000;
+    font-weight: 700;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.nav-links li a {
+    display: inline-block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #333;
+}
+.fa-magnifying-glass {
+    font-size: 14px;     
+    color: #555;         
+    cursor: pointer;      
+    transition: 0.3s;
+}
+
+.fa-magnifying-glass:hover {
+    color: #004a99;      
+}
+.contact-btn {
+    position: relative;
+    display: inline-block;
+    border: 1.5px solid #004a99;
+    padding: 10px 30px;
+    text-decoration: none;
+    color: #004a99;
+    font-size: 10px;
+    font-weight: bold;
+    transition: color 0.4s;
+    z-index: 1;
+    overflow: hidden;
+}
+.contact-btn::before {
+    content: "";
+    position: absolute;
+    z-index: -1; 
+    top: 100%;   
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #004a99; 
+    transition: all 0.4s;
+}
+.contact-btn:hover {
+    color: #fff; 
+}
+.contact-btn:hover::before {
+    top: 0; 
+}
+
+   /* BOARD HERO SECTION */
+
+.board-hero {
+    width: 100%;
+    position: relative;
+}
+
+.hero-image {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-image .container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+.blue-badge {
+    display: inline-block;
+    background-color: var(--title-color);
+    padding: 15px 40px;
+    width: 800px;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.blue-badge h1 {
+    color: white;
+    margin: 0;
+    letter-spacing: 2px;
+    font-weight: 600;
+    font-family: "DM Serif Text";
+}
+
+/* Intro Section */
+        .intro-section {
+            padding: 60px 0 30px;
+            background: var(--bg-color);
+        }
+
+        .intro-text p{
+            max-width: 900px;
+            margin: 0 auto 60px; 
+            text-align: center;
+            line-height: 1.8;
+            font-size: 20px;
+            color: var(--title-color);
+            padding: 0 20px;
+        }
+
+    .service-card {
+            display: flex; 
+            align-items: flex-start;
+            gap: 5px; 
+            margin-bottom: 60px;
+            background: transparent;
+        }
+
+    .service-image-container {
+            flex: 0 0 30%; 
+            max-width: 250px; 
+        }
+
+.service-image-container img {
+    width: 40%;
+    padding-left: 90px;
+    height: auto;
+    object-fit: contain; 
+    border-radius: 4px;
+}
+
+.service-content {
+    flex: 1; 
+}
+
+.service-content h2 {
+    color: var(--title-color);
+    font-size: 1.8rem;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.service-content p {
+    color: var(--paragraph-color);
+    line-height: 1.8;
+    font-size: 18px;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .service-card {
+        flex-direction: column; 
+        text-align: center;
+    }
+    .service-image-container {
+        margin: 0 auto 20px;
+        width: 50%;
+    }
+}
+
+        /* Commitment Section */
+        .commitment-section {
+            background: var(--light-gray);
+            padding: 40px 35px;
+            border-radius: 12px;
+            margin: 40px 0;
+            border-left: 4px solid var(--primary-blue);
+        }
+
+        .commitment-section p {
+            color: var(--title-color);
+            line-height: 1.8;
+            font-size: 18px;
+            text-align: center;
+        }
+
+        /* Bottom Links */
+        .bottom-links {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            margin: 30px 60px;
+            padding-top: 20px;
+        }
+
+        .bottom-links a {
+            color: var(--title-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 20px;
+            transition: color 0.3s ease;
+        }
+
+        .bottom-links a:hover {
+            color: var(--hover-blue);
+}

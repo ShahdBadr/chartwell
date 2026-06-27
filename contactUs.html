@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Chartwell Partners</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="contactUs.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+    <div class="logo">
+        <a href="index.html" class="logo-link">
+            <img src="images/logoImg (1).svg" alt="logo" width="246px" height="23px" />
+        </a>
+    </div>
+
+    <button class="menu-toggle" id="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <nav>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="ourfirm.html">OUR FIRM</a></li>
+            <li class="dropdown">
+                <a href="#">EXPERTISE ▾</a>
+                <ul class="dropdown-content">
+                    <li><a href="financial.html">Financial Services</a></li>
+                    <li><a href="realState.html">Real Estate</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="#">SERVICES ▾</a>
+                <ul class="dropdown-content">
+                    <li><a href="excutiveSearch.html">Executive Search</a></li>
+                    <li><a href="boardServices.html">Board Services</a></li>
+                    <li><a href="leadershipAdvisory.html">Leadership Advisory</a></li>
+                </ul>
+            </li>
+            <li><a href="#"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+            <li class="mobile-contact-btn">
+                <a href="contactUs.html">CONTACT US</a>
+            </li>
+        </ul>
+    </nav>
+
+    <a href="contactUs.html" class="contact-btn">CONTACT US</a>
+
+    <div class="theme-switch-wrapper">
+        <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round">
+                <i class="fas fa-sun"></i>
+                <i class="fas fa-moon"></i>
+            </div>
+        </label>
+    </div>
+</header>
+
+    <main class="contact-page">
+    <canvas id="falling-canvas"></canvas>
+    <div class="contact-container">
+        <h1 class="contact-header">Contact Us</h1>
+
+        <div class="contact-content">
+            <div class="contact-image">
+                <img src="images/CWP-ContactUs-Opt-530x760.jpg" alt="Contact Us" />
+            </div>
+
+            <div class="contact-form">
+                <form id="contactForm" action="#" method="POST">
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label>YOUR NAME *</label>
+                            <input type="text" name="name" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label>NAME OF YOUR ORGANIZATION</label>
+                            <input type="text" name="organization">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label>HQ LOCATION</label>
+                            <input type="text" name="location">
+                        </div>
+
+                        <div class="form-field">
+                            <label>YOUR TITLE</label>
+                            <input type="text" name="title">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label>EMAIL *</label>
+                            <input type="email" name="email" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label>PHONE</label>
+                            <input type="tel" name="phone">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label>INQUIRY TYPE</label>
+                            <select name="inquiry" class="form-select">
+                                <option value="">Please Select</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="executive-search">Executive Search</option>
+                                <option value="board-services">Board Services</option>
+                                <option value="leadership-advisory">Leadership Advisory</option>
+                                <option value="careers">Careers</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label>REFERRAL SOURCE</label>
+                            <select name="referral" class="form-select">
+                                <option value="">Please Select</option>
+                                <option value="search-engine">Search Engine</option>
+                                <option value="linkedin">LinkedIn</option>
+                                <option value="referral">Referral</option>
+                                <option value="conference">Conference</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-field full-width">
+                        <label>MESSAGE</label>
+                        <textarea name="message" rows="5"></textarea>
+                        <div class="message-counter">0 / 180</div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+            </div>
+        </div>
+
+        </div>
+    </div>
+</main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="https://chartwellpartners.com/wp-content/uploads/2021/05/logo-white.svg" alt="Chartwell Partners" class="footer-logo">
+                </div>
+
+                <div class="footer-nav-column">
+                    <h4>ABOUT</h4>
+                    <ul>
+                        <li><a href="#">Our Firm</a></li>
+                        <li><a href="contactUs.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-column">
+                    <h4>EXPERTISE</h4>
+                    <ul>
+                        <li><a href="financial.html">Financial Services</a></li>
+                        <li><a href="realestate.html">Real Estate</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-cta">
+                    <p>A retained executive search firm dedicated to identifying exceptional leaders.</p>
+                    <a href="contactUs.html" class="footer-contact-btn">CONTACT US</a>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-middle">
+                <div class="location-label">
+                    <h4>LOCATIONS</h4>
+                </div>
+                <div class="office-details">
+                    <h4>MAIN OFFICE</h4>
+                    <address>
+                        300 Crescent Court<br>
+                        Suite 1425<br>
+                        Dallas, TX 75201<br><br>
+                        Phone: <a href="tel:2142691900" class="phone-link">(214) 269-1900</a>
+                    </address>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/company/chartwell-partners/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://x.com/chartwellus" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+                <div class="copyright-info">
+                    <span>© 2026 All Rights Reserved.</span>
+                    <div class="site-branding">
+                        <img class="siteImg" src="https://chartwellpartners.com/wp-content/themes/chartwell/images/logo-tegan.svg" alt="Tegan Logo"/> 
+                        <a href="https://tegan.io" class="site-by" target="_blank">Site by Tegan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="falling.js"></script>
+</body>
+</html>

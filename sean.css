@@ -1,0 +1,197 @@
+.container {
+    max-width: 1200px; 
+    margin: 0 auto;    
+    padding: 0 20px;   
+}
+.profile-section {
+    padding: 80px 0;
+    background-color: var(--profile-bg);
+    font-family: 'Inter', sans-serif;
+}
+
+.profile-container {
+    display: flex;
+    gap: 100px; 
+    align-items: flex-start;
+}
+
+.profile-sidebar {
+    flex: 1;
+    max-width: 420px;
+    position: relative;
+    z-index: 1;
+}
+.profile-sidebar::after {
+    content: "";
+    position: absolute;
+    top: 25px;       
+    right: -25px; 
+    left: 25px;
+    bottom: 0;    
+    background-color: var(--profile-sidebar-bg);
+    z-index: -1;      
+}
+.contact-info-box {
+    background-color: transparent; 
+    padding: 40px 30px;
+    margin-top: 0; 
+}
+.profile-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.contact-info-box {
+    background-color: var(--profile-sidebar-bg);
+    padding: 30px;
+    margin-top: -5px; 
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.contact-item i {
+    color: var(--contact-text-color);
+    font-size: 14px;
+    width: 20px;
+}
+
+.contact-item a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    transition: 0.3s;
+}
+.sean-tel:hover,
+.seanoneal:hover{
+    color: #004a99;
+}
+
+.profile-details {
+    flex: 2;
+}
+
+.details-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 56px;
+    color: var(--title-color);
+    margin: 0 0 10px 0;
+}
+
+.role-title {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #004a99;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+}
+
+.bio-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--bio-text-color);
+    margin-bottom: 25px;
+}
+
+@media (max-width: 992px) {
+    .profile-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .profile-sidebar {
+        max-width: 100%;
+        width: 100%;
+    }
+    
+    .details-header h1 {
+        font-size: 40px;
+    }
+}
+
+/* News section */
+.news-section {
+    padding: 100px 0;
+    background-color: var(--section-bg);
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: var(--title-color);
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; 
+}
+
+.news-card {
+    background: transparent;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.news-image {
+    position: relative;
+    z-index: 1;
+    margin-bottom: 20px;
+}
+.news-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease;
+}
+.news-image img:hover {
+    transform: scale(1.04);
+}
+
+.news-category {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #004a99;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.news-heading {
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--title-color);
+    font-weight: 700;
+    margin: 0;
+}
+.news-heading a{
+    text-decoration: none;
+    color: var(--title-color);
+    transition: 0.3s;     
+    display: inline-block;
+}
+.news-heading a:hover {
+    color: #004a99;       
+}
+
+
+@media (max-width: 992px) {
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+@media (max-width: 600px) {
+    .news-grid {
+        grid-template-columns: 1fr; 
+    }
+}
